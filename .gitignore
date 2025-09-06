@@ -1,0 +1,42 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.idea/
+.vscode/
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+build/
+target/
+coverage/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Logs & caches
+*.log
+.cache/
+
+# Databases
+*.sqlite
+*.db
+
+# Credentials & secrets
+.env
+.env.*
+*.env
+secrets.*
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+aws_credentials
+.credentials
+
